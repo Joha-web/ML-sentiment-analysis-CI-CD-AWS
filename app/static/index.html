@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sentiment Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Sentiment Analysis</h1>
+
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <button id="analyzeBtn">Analyze</button>
+
+    <div id="result" class="hidden">
+        <h2>Result</h2>
+        <p><strong>Label:</strong> <span id="label"></span></p>
+        <p><strong>Score:</strong> <span id="score"></span></p>
+        <p><strong>Latency:</strong> <span id="latency"></span> ms</p>
+    </div>
+
+    <p id="error" class="error hidden"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
